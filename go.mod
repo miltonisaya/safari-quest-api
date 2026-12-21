@@ -18,7 +18,7 @@ require (
 	gorm.io/gorm v1.31.1
 )
 
-require github.com/rabbitmq/amqp091-go v1.10.0 // indirect
+require github.com/rabbitmq/amqp091-go v1.13.0
 
 require (
 	github.com/KyleBanks/depth v1.2.1 // indirect
